@@ -1,0 +1,13 @@
+# Core dependencies for the Gold Tier AI Employee
+
+# For making HTTP requests to MCP servers
+requests
+
+# For colorful console output
+colorama
+
+# For LLM integration to enable intelligent planning
+google-generativeai
+
+# For testing the application
+pytest

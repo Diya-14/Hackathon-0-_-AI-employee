@@ -1,0 +1,19 @@
+{
+  "name": "mcp-twitter-server",
+  "version": "1.0.0",
+  "description": "Mission Control Platform for Twitter (X) API v2 Operations",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.5",
+    "dotenv": "^16.4.1",
+    "oauth-1.0a": "^2.2.6",
+    "crypto-js": "^4.2.0"
+  }
+}

@@ -1,0 +1,40 @@
+2026-02-22T17:24:45.297Z - INFO - MCP Meta Server running on http://localhost:3003
+2026-02-22T17:24:45.304Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-meta-server.log
+2026-02-22T17:24:45.304Z - ERROR - Meta credentials are not fully configured in .env file.
+2026-02-22T17:24:45.305Z - ERROR - Meta server started but credentials are not fully configured. Please check .env file.
+2026-02-22T17:31:31.044Z - INFO - MCP Meta Server running on http://localhost:3003
+2026-02-22T17:31:31.053Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-meta-server.log
+2026-02-22T17:31:31.054Z - ERROR - Meta server started but credentials are not fully configured. Please check .env file.
+2026-02-22T17:31:31.054Z - ERROR - Meta credentials are not fully configured in .env file.
+2026-03-02T17:19:45.424Z - INFO - MCP Meta Server running on http://localhost:3003
+2026-03-02T17:19:45.426Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-meta-server.log
+2026-03-02T17:19:45.427Z - ERROR - Meta server started but credentials are not fully configured. Please check .env file.
+2026-03-02T17:19:45.427Z - ERROR - Meta credentials are not fully configured in .env file.
+2026-03-04T17:10:47.213Z - INFO - MCP Meta Server running on http://localhost:3003
+2026-03-04T17:10:47.216Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-meta-server.log
+2026-03-04T17:10:47.216Z - ERROR - Meta server started but credentials are not fully configured. Please check .env file.
+2026-03-04T17:10:47.216Z - ERROR - Meta credentials are not fully configured in .env file.
+2026-03-04T17:14:15.771Z - INFO - MCP Meta Server running on http://localhost:3003
+2026-03-04T17:14:15.776Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-meta-server.log
+2026-03-04T17:14:15.777Z - ERROR - Meta server started but credentials are not fully configured. Please check .env file.
+2026-03-04T17:14:15.777Z - ERROR - Meta credentials are not fully configured in .env file.
+2026-03-04T17:37:09.406Z - INFO - MCP Meta Server running on http://localhost:3003
+2026-03-04T17:37:09.412Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-meta-server.log
+2026-03-04T17:37:09.412Z - ERROR - Meta credentials are not fully configured in .env file.
+2026-03-04T17:37:09.415Z - ERROR - Meta server started but credentials are not fully configured. Please check .env file.
+2026-03-04T17:38:19.481Z - INFO - MCP Meta Server running on http://localhost:3003
+2026-03-04T17:38:19.488Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-meta-server.log
+2026-03-04T17:38:19.488Z - ERROR - Meta credentials are not fully configured in .env file.
+2026-03-04T17:38:19.489Z - ERROR - Meta server started but credentials are not fully configured. Please check .env file.
+2026-03-04T17:43:44.872Z - INFO - MCP Meta Server running on http://localhost:3003
+2026-03-04T17:43:44.875Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-meta-server.log
+2026-03-04T17:43:44.876Z - ERROR - Meta server started but credentials are not fully configured. Please check .env file.
+2026-03-04T17:43:44.875Z - ERROR - Meta credentials are not fully configured in .env file.
+2026-03-04T17:46:28.906Z - INFO - MCP Meta Server running on http://localhost:3003
+2026-03-04T17:46:28.910Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-meta-server.log
+2026-03-04T17:46:28.910Z - ERROR - Meta credentials are not fully configured in .env file.
+2026-03-04T17:46:28.911Z - ERROR - Meta server started but credentials are not fully configured. Please check .env file.
+2026-03-04T17:49:11.632Z - INFO - MCP Meta Server running on http://localhost:3003
+2026-03-04T17:49:11.639Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-meta-server.log
+2026-03-04T17:49:11.641Z - ERROR - Meta server started but credentials are not fully configured. Please check .env file.
+2026-03-04T17:49:11.640Z - ERROR - Meta credentials are not fully configured in .env file.

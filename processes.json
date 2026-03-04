@@ -1,0 +1,42 @@
+[
+    {
+        "name": "MCP Email Server",
+        "command": ["node", "server.js"],
+        "cwd": "Integrations/mcp-email-server"
+    },
+    {
+        "name": "MCP Calendar Server",
+        "command": ["node", "server.js"],
+        "cwd": "Integrations/mcp-calendar-server"
+    },
+    {
+        "name": "MCP Odoo Server",
+        "command": ["node", "server.js"],
+        "cwd": "Integrations/mcp-odoo-server"
+    },
+    {
+        "name": "MCP Meta Server",
+        "command": ["node", "server.js"],
+        "cwd": "Integrations/mcp-meta-server"
+    },
+    {
+        "name": "MCP Twitter Server",
+        "command": ["node", "server.js"],
+        "cwd": "Integrations/mcp-twitter-server"
+    },
+    {
+        "name": "Business Inbox Watcher",
+        "command": ["python", "watch_business_inbox.py"],
+        "cwd": null
+    },
+    {
+        "name": "Personal Inbox Watcher",
+        "command": ["python", "watch_personal_inbox.py"],
+        "cwd": null
+    },
+    {
+        "name": "Planner (AI Brain)",
+        "command": ["python", "planner.py"],
+        "cwd": null
+    }
+]

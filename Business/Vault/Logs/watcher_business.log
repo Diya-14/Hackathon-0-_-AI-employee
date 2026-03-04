@@ -1,0 +1,166 @@
+2026-02-22 22:24:44,869 - INFO - Starting Business Inbox Watcher on: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox
+2026-02-22 22:24:44,870 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:24:44,871 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:24:49,872 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:24:49,873 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:24:54,874 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:24:54,875 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:24:59,876 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:24:59,876 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:25:04,877 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:25:04,877 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:25:09,879 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:25:09,879 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:25:14,919 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:25:14,919 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:25:19,924 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:25:19,924 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:25:24,925 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:25:24,926 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:25:29,927 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:25:29,927 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:25:34,928 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:25:34,929 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:25:39,929 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:25:39,930 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:25:44,931 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:25:44,933 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:25:49,945 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:25:49,945 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:25:54,946 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:25:54,946 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:25:59,947 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:25:59,948 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:26:04,949 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:26:04,950 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:26:09,951 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:26:09,952 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:26:14,953 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:26:14,953 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:26:19,955 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:26:19,955 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:26:24,956 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:26:24,956 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:26:29,957 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:26:29,958 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:26:34,959 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:26:34,960 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:26:39,963 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:26:39,963 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:26:44,964 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:26:44,964 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:26:49,966 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:26:49,966 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:26:54,967 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:26:54,967 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:26:59,969 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:26:59,969 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:27:04,970 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:27:04,970 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:27:09,971 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:27:09,971 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:27:14,972 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:27:14,973 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:27:19,974 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:27:19,974 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:27:24,975 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:27:24,975 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:27:29,977 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:27:29,977 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:27:34,980 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:27:34,981 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:27:39,983 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:27:39,983 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:27:44,984 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:27:44,985 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:27:49,986 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:27:49,986 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:27:54,987 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:27:54,988 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:27:59,989 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:27:59,989 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:28:04,990 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:28:04,990 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:28:09,992 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:28:09,992 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:28:15,003 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:28:15,004 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:28:20,006 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:28:20,006 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:28:25,007 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:28:25,007 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:28:30,008 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:28:30,008 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:28:35,010 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:28:35,010 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:28:40,011 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:28:40,011 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:28:45,013 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:28:45,013 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:28:50,015 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:28:50,015 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:28:55,016 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:28:55,017 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:29:00,018 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:29:00,019 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:29:05,020 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:29:05,020 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:29:10,022 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:29:10,022 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:29:15,023 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:29:15,023 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:29:20,024 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:29:20,024 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:29:25,027 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:29:25,028 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:29:30,029 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:29:30,029 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:29:35,030 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:29:35,030 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:29:40,031 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:29:40,032 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:29:45,033 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:29:45,033 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:29:50,034 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:29:50,034 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:29:55,036 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:29:55,036 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:30:00,037 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:30:00,037 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:30:05,038 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:30:05,038 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:30:10,039 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:30:10,040 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:30:15,041 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:30:15,041 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:30:20,043 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:30:20,043 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:30:25,044 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:30:25,044 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:30:30,045 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:30:30,046 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:30:35,047 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:30:35,047 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:30:40,048 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:30:40,048 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:30:45,050 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:30:45,050 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:30:50,051 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:30:50,052 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:30:55,052 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:30:55,053 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:31:00,054 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:31:00,054 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:31:05,055 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:31:05,055 - ERROR - Failed to create task from C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox\my_test_email.txt: name 'datetime' is not defined
+2026-02-22 22:31:30,672 - INFO - Starting Business Inbox Watcher on: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox
+2026-02-22 22:31:30,673 - INFO - New business file detected: my_test_email.txt
+2026-02-22 22:31:30,675 - INFO - Created task task_biz_1771781490_my_test_email from my_test_email.txt
+2026-03-02 22:19:45,041 - INFO - Starting Business Inbox Watcher on: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox
+2026-03-04 22:10:46,538 - INFO - Starting Business Inbox Watcher on: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox
+2026-03-04 22:14:05,033 - INFO - Starting Business Inbox Watcher on: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox
+2026-03-04 22:37:08,803 - INFO - Starting Business Inbox Watcher on: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox
+2026-03-04 22:38:19,033 - INFO - Starting Business Inbox Watcher on: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox
+2026-03-04 22:43:44,408 - INFO - Starting Business Inbox Watcher on: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox
+2026-03-04 22:46:28,342 - INFO - Starting Business Inbox Watcher on: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox
+2026-03-04 22:49:10,669 - INFO - Starting Business Inbox Watcher on: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Inbox

@@ -1,0 +1,40 @@
+2026-02-22T17:24:45.281Z - INFO - MCP Odoo Server running on http://localhost:3002
+2026-02-22T17:24:45.284Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-odoo-server.log
+2026-02-22T17:24:45.285Z - ERROR - Odoo credentials are not fully configured in .env file.
+2026-02-22T17:24:45.286Z - ERROR - Odoo server started but failed to authenticate on startup. Please check .env credentials and Odoo host.
+2026-02-22T17:31:31.041Z - INFO - MCP Odoo Server running on http://localhost:3002
+2026-02-22T17:31:31.044Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-odoo-server.log
+2026-02-22T17:31:31.044Z - ERROR - Odoo credentials are not fully configured in .env file.
+2026-02-22T17:31:31.045Z - ERROR - Odoo server started but failed to authenticate on startup. Please check .env credentials and Odoo host.
+2026-03-02T17:19:45.455Z - INFO - MCP Odoo Server running on http://localhost:3002
+2026-03-02T17:19:45.458Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-odoo-server.log
+2026-03-02T17:19:45.459Z - ERROR - Odoo credentials are not fully configured in .env file.
+2026-03-02T17:19:45.460Z - ERROR - Odoo server started but failed to authenticate on startup. Please check .env credentials and Odoo host.
+2026-03-04T17:10:47.213Z - INFO - MCP Odoo Server running on http://localhost:3002
+2026-03-04T17:10:47.216Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-odoo-server.log
+2026-03-04T17:10:47.218Z - ERROR - Odoo server started but failed to authenticate on startup. Please check .env credentials and Odoo host.
+2026-03-04T17:10:47.216Z - ERROR - Odoo credentials are not fully configured in .env file.
+2026-03-04T17:14:15.724Z - INFO - MCP Odoo Server running on http://localhost:3002
+2026-03-04T17:14:15.730Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-odoo-server.log
+2026-03-04T17:14:15.731Z - ERROR - Odoo credentials are not fully configured in .env file.
+2026-03-04T17:14:15.732Z - ERROR - Odoo server started but failed to authenticate on startup. Please check .env credentials and Odoo host.
+2026-03-04T17:37:09.318Z - INFO - MCP Odoo Server running on http://localhost:3002
+2026-03-04T17:37:09.333Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-odoo-server.log
+2026-03-04T17:37:09.339Z - ERROR - Odoo server started but failed to authenticate on startup. Please check .env credentials and Odoo host.
+2026-03-04T17:37:09.334Z - ERROR - Odoo credentials are not fully configured in .env file.
+2026-03-04T17:38:19.613Z - INFO - MCP Odoo Server running on http://localhost:3002
+2026-03-04T17:38:19.616Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-odoo-server.log
+2026-03-04T17:38:19.617Z - ERROR - Odoo credentials are not fully configured in .env file.
+2026-03-04T17:38:19.618Z - ERROR - Odoo server started but failed to authenticate on startup. Please check .env credentials and Odoo host.
+2026-03-04T17:43:44.825Z - INFO - MCP Odoo Server running on http://localhost:3002
+2026-03-04T17:43:44.829Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-odoo-server.log
+2026-03-04T17:43:44.830Z - ERROR - Odoo server started but failed to authenticate on startup. Please check .env credentials and Odoo host.
+2026-03-04T17:43:44.829Z - ERROR - Odoo credentials are not fully configured in .env file.
+2026-03-04T17:46:28.828Z - INFO - MCP Odoo Server running on http://localhost:3002
+2026-03-04T17:46:28.832Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-odoo-server.log
+2026-03-04T17:46:28.834Z - ERROR - Odoo server started but failed to authenticate on startup. Please check .env credentials and Odoo host.
+2026-03-04T17:46:28.832Z - ERROR - Odoo credentials are not fully configured in .env file.
+2026-03-04T17:49:11.529Z - INFO - MCP Odoo Server running on http://localhost:3002
+2026-03-04T17:49:11.546Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-odoo-server.log
+2026-03-04T17:49:11.551Z - ERROR - Odoo server started but failed to authenticate on startup. Please check .env credentials and Odoo host.
+2026-03-04T17:49:11.546Z - ERROR - Odoo credentials are not fully configured in .env file.

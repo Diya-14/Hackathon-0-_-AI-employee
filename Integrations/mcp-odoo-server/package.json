@@ -1,0 +1,17 @@
+{
+  "name": "mcp-odoo-server",
+  "version": "1.0.0",
+  "description": "Mission Control Platform for Odoo Accounting Operations",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.5",
+    "dotenv": "^16.4.1"
+  }
+}

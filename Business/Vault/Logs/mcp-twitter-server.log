@@ -1,0 +1,40 @@
+2026-02-22T17:24:45.390Z - INFO - MCP Twitter Server running on http://localhost:3004
+2026-02-22T17:24:45.392Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-twitter-server.log
+2026-02-22T17:24:45.393Z - ERROR - Twitter App credentials (Consumer Key/Secret) are missing in .env.
+2026-02-22T17:24:45.393Z - ERROR - Twitter server started but credentials are not fully configured or invalid. Please check .env file.
+2026-02-22T17:31:31.146Z - INFO - MCP Twitter Server running on http://localhost:3004
+2026-02-22T17:31:31.148Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-twitter-server.log
+2026-02-22T17:31:31.149Z - ERROR - Twitter server started but credentials are not fully configured or invalid. Please check .env file.
+2026-02-22T17:31:31.148Z - ERROR - Twitter App credentials (Consumer Key/Secret) are missing in .env.
+2026-03-02T17:19:45.549Z - INFO - MCP Twitter Server running on http://localhost:3004
+2026-03-02T17:19:45.551Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-twitter-server.log
+2026-03-02T17:19:45.551Z - ERROR - Twitter server started but credentials are not fully configured or invalid. Please check .env file.
+2026-03-02T17:19:45.551Z - ERROR - Twitter App credentials (Consumer Key/Secret) are missing in .env.
+2026-03-04T17:10:47.305Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-twitter-server.log
+2026-03-04T17:10:47.305Z - ERROR - Twitter App credentials (Consumer Key/Secret) are missing in .env.
+2026-03-04T17:10:47.305Z - ERROR - Twitter server started but credentials are not fully configured or invalid. Please check .env file.
+2026-03-04T17:10:47.302Z - INFO - MCP Twitter Server running on http://localhost:3004
+2026-03-04T17:14:15.842Z - INFO - MCP Twitter Server running on http://localhost:3004
+2026-03-04T17:14:15.845Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-twitter-server.log
+2026-03-04T17:14:15.845Z - ERROR - Twitter App credentials (Consumer Key/Secret) are missing in .env.
+2026-03-04T17:14:15.846Z - ERROR - Twitter server started but credentials are not fully configured or invalid. Please check .env file.
+2026-03-04T17:37:09.506Z - INFO - MCP Twitter Server running on http://localhost:3004
+2026-03-04T17:37:09.509Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-twitter-server.log
+2026-03-04T17:37:09.509Z - ERROR - Twitter App credentials (Consumer Key/Secret) are missing in .env.
+2026-03-04T17:37:09.510Z - ERROR - Twitter server started but credentials are not fully configured or invalid. Please check .env file.
+2026-03-04T17:38:19.597Z - INFO - MCP Twitter Server running on http://localhost:3004
+2026-03-04T17:38:19.601Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-twitter-server.log
+2026-03-04T17:38:19.602Z - ERROR - Twitter App credentials (Consumer Key/Secret) are missing in .env.
+2026-03-04T17:38:19.602Z - ERROR - Twitter server started but credentials are not fully configured or invalid. Please check .env file.
+2026-03-04T17:43:44.919Z - INFO - MCP Twitter Server running on http://localhost:3004
+2026-03-04T17:43:44.922Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-twitter-server.log
+2026-03-04T17:43:44.923Z - ERROR - Twitter server started but credentials are not fully configured or invalid. Please check .env file.
+2026-03-04T17:43:44.922Z - ERROR - Twitter App credentials (Consumer Key/Secret) are missing in .env.
+2026-03-04T17:46:29.036Z - INFO - MCP Twitter Server running on http://localhost:3004
+2026-03-04T17:46:29.039Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-twitter-server.log
+2026-03-04T17:46:29.040Z - ERROR - Twitter server started but credentials are not fully configured or invalid. Please check .env file.
+2026-03-04T17:46:29.039Z - ERROR - Twitter App credentials (Consumer Key/Secret) are missing in .env.
+2026-03-04T17:49:11.761Z - INFO - MCP Twitter Server running on http://localhost:3004
+2026-03-04T17:49:11.765Z - INFO - Logging to: C:\Users\Dell\OneDrive\Documents\GitHub\Hackathon-0-_-AI-employee\Business\Vault\Logs\mcp-twitter-server.log
+2026-03-04T17:49:11.766Z - ERROR - Twitter App credentials (Consumer Key/Secret) are missing in .env.
+2026-03-04T17:49:11.766Z - ERROR - Twitter server started but credentials are not fully configured or invalid. Please check .env file.

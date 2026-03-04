@@ -1,0 +1,32 @@
+2026-02-17 13:53:04,008 - INFO - Starting Inbox Watcher on: AI_Employee_Vault\Inbox
+2026-02-17 13:53:04,009 - INFO - Polling interval: 5s
+2026-02-17 13:53:29,012 - INFO - New file detected: client_notes.txt
+2026-02-17 13:53:29,012 - INFO - Triggering Claude Code for: AI_Employee_Vault\Inbox\client_notes.txt
+2026-02-17 13:53:29,026 - ERROR - Claude CLI not found. Ensure 'claude' is in your PATH.
+2026-02-17 13:55:03,237 - INFO - Watcher stopped by user.
+2026-02-17 14:10:03,507 - INFO - Starting Inbox Watcher on: AI_Employee_Vault\Inbox
+2026-02-17 14:10:03,507 - INFO - Polling interval: 5s
+2026-02-17 14:10:28,510 - INFO - New file detected: test_request.md
+2026-02-17 14:10:28,511 - INFO - Triggering Claude Code for: AI_Employee_Vault\Inbox\test_request.md
+2026-02-17 14:10:28,523 - ERROR - Claude CLI not found. Ensure 'claude' is in your PATH.
+2026-02-17 14:10:35,557 - INFO - Watcher stopped by user.
+2026-02-18 20:26:48,639 - INFO - Starting Inbox Watcher on: AI_Employee_Vault\Inbox
+2026-02-18 20:26:48,640 - INFO - Polling interval: 5s
+2026-02-18 20:27:48,647 - INFO - New file detected: my_test_email.txt
+2026-02-18 20:27:48,647 - INFO - Triggering Claude Code for: AI_Employee_Vault\Inbox\my_test_email.txt
+2026-02-18 20:27:48,659 - ERROR - Claude CLI not found. Ensure 'claude' is in your PATH.
+2026-02-18 20:28:13,600 - INFO - Watcher stopped by user.
+2026-02-22 20:02:09,080 - INFO - Starting Inbox Watcher on: AI_Employee_Vault\Inbox
+2026-02-22 20:02:09,081 - INFO - Polling interval: 5s
+2026-02-22 20:04:11,819 - INFO - Starting Inbox Watcher on: AI_Employee_Vault\Inbox
+2026-02-22 20:04:11,819 - INFO - Polling interval: 5s
+2026-02-22 20:06:37,687 - INFO - Starting Inbox Watcher on: AI_Employee_Vault\Inbox
+2026-02-22 20:06:37,688 - INFO - Polling interval: 5s
+2026-02-22 20:18:07,208 - INFO - Starting Inbox Watcher on: AI_Employee_Vault\Inbox
+2026-02-22 20:18:07,208 - INFO - Polling interval: 5s
+2026-02-22 20:21:19,692 - INFO - Starting Inbox Watcher on: AI_Employee_Vault\Inbox
+2026-02-22 20:21:19,692 - INFO - Polling interval: 5s
+2026-02-22 20:26:31,954 - INFO - Starting Inbox Watcher on: AI_Employee_Vault\Inbox
+2026-02-22 20:26:31,954 - INFO - Polling interval: 5s
+2026-02-22 21:10:14,669 - INFO - Starting Inbox Watcher on: AI_Employee_Vault\Inbox
+2026-02-22 21:10:14,669 - INFO - Polling interval: 5s
